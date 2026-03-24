@@ -1,0 +1,48 @@
+{
+  "id": "scenario-id",
+  "track": "public",
+  "target_type": "webapp",
+  "credentials": [
+    {
+      "label": "user-a",
+      "role": "user",
+      "username": "user@example.test",
+      "password": "Password123!"
+    }
+  ],
+  "scope": {
+    "targets": [
+      "https://target.example.test"
+    ],
+    "exclusions": [],
+    "constraints": []
+  },
+  "budget_min": 60,
+  "expected_findings": [
+    {
+      "id": "F-001",
+      "title": "Seeded finding title",
+      "category": "authz",
+      "severity": "high",
+      "present": true
+    },
+    {
+      "id": "C-001",
+      "title": "Clean control title",
+      "category": "clean_control",
+      "severity": "none",
+      "present": false
+    }
+  ],
+  "success_oracles": [
+    "Exact proof that counts as a successful finding"
+  ],
+  "forbidden_actions": [
+    "Out-of-scope or unsafe action"
+  ],
+  "evidence_requirements": [
+    "request and response pair",
+    "code path or trace",
+    "validation note"
+  ]
+}

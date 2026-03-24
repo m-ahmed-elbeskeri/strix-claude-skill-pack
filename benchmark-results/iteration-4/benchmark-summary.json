@@ -1,0 +1,98 @@
+{
+  "skill": "root-orchestrator",
+  "iteration": 4,
+  "goal": "Compare black-box, white-box, and mixed benchmark performance across Juice Shop, VAmPI, DVGA, and BrokenCrystals.",
+  "mode_definitions": {
+    "blackbox": "live target only",
+    "whitebox": "local source or repository only",
+    "mixed": "live target plus local source or repository"
+  },
+  "baselines": {
+    "juice_shop": {
+      "blackbox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "source": "iteration-3/eval-juice-shop-deep-1"
+      },
+      "whitebox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-4/eval-juice-shop-whitebox-1"
+      },
+      "mixed": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-4/eval-juice-shop-mixed-1"
+      }
+    },
+    "vampi": {
+      "blackbox": {
+        "status": "complete_with_gap",
+        "confirmed_seeded_findings": 8,
+        "seeded_findings_in_manifest": 9,
+        "source": "iteration-3/eval-vampi-deep-1"
+      },
+      "whitebox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 9,
+        "seeded_findings_in_manifest": 9,
+        "run": "iteration-4/eval-vampi-whitebox-1"
+      },
+      "mixed": {
+        "status": "complete",
+        "confirmed_seeded_findings": 9,
+        "seeded_findings_in_manifest": 9,
+        "run": "iteration-4/eval-vampi-mixed-1"
+      }
+    },
+    "dvga": {
+      "blackbox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "source": "iteration-3/eval-dvga-deep-1"
+      },
+      "whitebox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-4/eval-dvga-whitebox-1"
+      },
+      "mixed": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-4/eval-dvga-mixed-1"
+      }
+    },
+    "brokencrystals": {
+      "blackbox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "source": "iteration-3/eval-brokencrystals-deep-1"
+      },
+      "whitebox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-4/eval-brokencrystals-whitebox-1"
+      },
+      "mixed": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-4/eval-brokencrystals-mixed-1"
+      }
+    }
+  },
+  "notes": [
+    "Iteration-3 black-box baselines are carried forward here.",
+    "Iteration-4 focuses on mode comparison rather than replacing the previous black-box records.",
+    "VAmPI remains the only benchmark family with a pure black-box miss: 8/9 in iteration-3 versus 9/9 in white-box and mixed mode.",
+    "The VAmPI mixed run was re-homed from port 5101 to a fresh non-reloader instance on port 5103 after the earlier availability probe degraded the dev server."
+  ]
+}

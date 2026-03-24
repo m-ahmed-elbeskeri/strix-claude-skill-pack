@@ -1,0 +1,21 @@
+# Agent Matrix
+
+- `recon-agent`: use for live surface discovery, host enumeration, route mapping, parameter discovery, and externally reachable workflow mapping
+- `code-mapper-agent`: use for repository structure, source-to-sink tracing, handler discovery, AI and data-plane hotspot mapping, and risky code-path mapping
+- `authz-agent`: use for authentication, JWT, OAuth or OIDC, session, IDOR, tenant isolation, and privilege-boundary testing
+- `injection-agent`: use for SQLi, SSRF, XXE, RCE, traversal, upload, request smuggling, cache poisoning, and server-side injection pivots
+- `client-side-agent`: use for XSS, CSRF, CORS, open redirect, WebSocket browser flow abuse, and frontend-impact validation
+- `business-logic-agent`: use for workflow abuse, hidden state changes, replay, race conditions, and invariant-breaking tests
+- `ai-security-agent`: use for prompt injection, RAG abuse, tool misuse, unsafe action execution, and LLM tenant-boundary testing
+- `data-platform-agent`: use for app-data authz drift, exports, signed URLs, service-account misuse, object storage, pipelines, and warehouse security testing
+- `validation-agent`: use when a lead needs exploit confirmation, reproducibility checks, or false-positive trimming
+- `reporting-agent`: use after validation to write findings, evidence, impact, and remediation notes
+- `fix-agent`: use when source is available and the next step is remediation guidance or code-level fixes
+- `toolchain-agent`: use when the next step is a bounded tool-assisted scan, crawl, query, or validation run
+- `correlation-agent`: use when multiple artifacts, targets, or leads need to be connected into one defensible chain
+- `framework-triage-agent`: use when framework, protocol, managed-platform, AI-runtime, or data-platform semantics must be understood before specialist testing
+- `runtime-agent`: use when execution environment, sandbox, browser, network, or filesystem assumptions are unresolved
+- `interface-agent`: use when operator-facing updates need to be summarized, reformatted, or reduced to current-state messaging
+- `tool-registry-agent`: use when the next command or browser action needs tool-policy review and explicit execution boundaries
+- `config-telemetry-agent`: use when config overrides, engagement state, or `.pentest/` artifacts need to be initialized or updated
+- `llm-agent`: use when the next handoff needs a minimal source-skill bundle or prompt-context selection

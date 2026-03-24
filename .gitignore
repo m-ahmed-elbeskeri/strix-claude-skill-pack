@@ -1,0 +1,12 @@
+.benchmarks/**/.git/
+.benchmarks/**/.venv/
+.benchmarks/**/node_modules/
+.benchmarks/**/target/
+.benchmarks/**/dist/
+.benchmarks/**/build/
+.benchmarks/**/database.db
+.benchmarks/**/*.sqlite
+.benchmarks/**/*.log
+.benchmarks/juice-shop-dist/
+.benchmarks/vampi-runs/
+.agents/

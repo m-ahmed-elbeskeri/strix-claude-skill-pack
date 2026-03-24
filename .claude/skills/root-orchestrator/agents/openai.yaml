@@ -1,0 +1,7 @@
+interface:
+  display_name: "Deep Pentest Orchestrator"
+  short_description: "Coordinate deep pentest runs across web, AI, and data systems"
+  default_prompt: "Use $root-orchestrator to run a deep pentest against the supplied web, AI, or data targets."
+
+policy:
+  allow_implicit_invocation: true

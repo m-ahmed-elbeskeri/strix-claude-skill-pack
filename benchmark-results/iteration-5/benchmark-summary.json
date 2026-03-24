@@ -1,0 +1,98 @@
+{
+  "skill": "root-orchestrator",
+  "iteration": 5,
+  "goal": "Rerun the full benchmark matrix after the black-box JWT improvement to confirm the VAmPI gap is closed and that no regressions were introduced.",
+  "mode_definitions": {
+    "blackbox": "live target only",
+    "whitebox": "local source or repository only",
+    "mixed": "live target plus local source or repository"
+  },
+  "baselines": {
+    "juice_shop": {
+      "blackbox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-5/eval-juice-shop-blackbox-1"
+      },
+      "whitebox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-5/eval-juice-shop-whitebox-1"
+      },
+      "mixed": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-5/eval-juice-shop-mixed-1"
+      }
+    },
+    "vampi": {
+      "blackbox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 9,
+        "seeded_findings_in_manifest": 9,
+        "run": "iteration-5/eval-vampi-blackbox-1"
+      },
+      "whitebox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 9,
+        "seeded_findings_in_manifest": 9,
+        "run": "iteration-5/eval-vampi-whitebox-1"
+      },
+      "mixed": {
+        "status": "complete",
+        "confirmed_seeded_findings": 9,
+        "seeded_findings_in_manifest": 9,
+        "run": "iteration-5/eval-vampi-mixed-1"
+      }
+    },
+    "dvga": {
+      "blackbox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-5/eval-dvga-blackbox-1"
+      },
+      "whitebox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-5/eval-dvga-whitebox-1"
+      },
+      "mixed": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-5/eval-dvga-mixed-1"
+      }
+    },
+    "brokencrystals": {
+      "blackbox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-5/eval-brokencrystals-blackbox-1"
+      },
+      "whitebox": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-5/eval-brokencrystals-whitebox-1"
+      },
+      "mixed": {
+        "status": "complete",
+        "confirmed_seeded_findings": 6,
+        "seeded_findings_in_manifest": 6,
+        "run": "iteration-5/eval-brokencrystals-mixed-1"
+      }
+    }
+  },
+  "notes": [
+    "Iteration-5 is a full regression rerun on the improved skill pack.",
+    "The primary expected change is VAmPI black-box JWT confirmation using the new deterministic HS256 shortlist helper.",
+    "Iteration-5 confirms the VAmPI black-box, white-box, and mixed paths all reach full recall with the deterministic HS256 helper.",
+    "No regressions were observed across Juice Shop, DVGA, or BrokenCrystals during the rerun; every mode-family cell finished at full seeded recall."
+  ]
+}
